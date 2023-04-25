@@ -12,3 +12,5 @@ Restart Ubuntu and:
 ```
 sudo do-release-upgrade
 ```
+Reference:
+https://askubuntu.com/questions/1428423/upgrade-ubuntu-in-wsl2-from-20-04-to-22-04
