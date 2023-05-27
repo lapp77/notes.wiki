@@ -113,3 +113,7 @@
 
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
+
+# How-to's
+## Kubernetes
+- https://blog.radwell.codes/2021/05/kubernetes-on-raspberry-pi/
