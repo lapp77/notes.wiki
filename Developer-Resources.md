@@ -117,3 +117,4 @@
 # How-to's
 ## Kubernetes
 - https://blog.radwell.codes/2021/05/kubernetes-on-raspberry-pi/
+- https://jussiroine.com/2021/06/building-a-kubernetes-cluster-using-raspberry-pi-4/
