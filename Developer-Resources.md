@@ -115,6 +115,9 @@
 ## CSS
 - https://www.freecodecamp.org/news/complete-guide-to-css-transform-functions-and-properties/
 
+## Linux / Shell Scripting
+- https://www.freecodecamp.org/news/how-to-search-for-files-from-the-linux-command-line/
+
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
 
