@@ -88,6 +88,7 @@
 
 # Articles
 ## Javascript
+- https://www.freecodecamp.org/news/how-javascript-works-behind-the-scenes/
 - https://www.freecodecamp.org/news/execution-context-how-javascript-works-behind-the-scenes
 - https://www.freecodecamp.org/news/scope-and-closures-in-javascript/
 - https://www.freecodecamp.org/news/lexical-scope-in-javascript/
@@ -110,6 +111,9 @@
 
 ## Data Visualization
 - https://www.smashingmagazine.com/2023/01/guide-getting-data-visualization-right/
+
+## CSS
+- https://www.freecodecamp.org/news/complete-guide-to-css-transform-functions-and-properties/
 
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
