@@ -118,6 +118,9 @@
 ## Linux / Shell Scripting
 - https://www.freecodecamp.org/news/how-to-search-for-files-from-the-linux-command-line/
 
+## Git
+- https://www.freecodecamp.org/news/git-rebase-handbook/
+
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
 
