@@ -53,6 +53,7 @@
 
 ## Cloud
 - https://www.coursera.org/learn/gcp-fundamentals-aws
+- https://www.freecodecamp.org/news/how-to-use-terraform-to-deploy-a-site-on-google-cloud-platform
 
 ## Docker
 - https://www.freecodecamp.org/news/learn-docker-by-building-a-node-express-app/
