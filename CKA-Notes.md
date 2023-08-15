@@ -1,0 +1,78 @@
+## Cluster Installation and Configuration
+### Upgrade cluster components
+In control-plane node:
+```
+# list components, get current and target versions
+kubeadm upgrade plan
+
+# upgrade kubeadm
+apt update
+apt install -y kubeadm={version}-00
+
+# upgrade cluster components
+kubeadm upgrade apply v{version}
+```
+### etcd Datastore
+In control-plane node:
+```
+# install etcdctl
+apt update
+apt install -y etcd-client
+
+# set API to version 3
+export ETCDCTL_API=3
+etcdctl version
+
+# save snapshot
+etcdctl snapshot save {snapshot_name} --cacert /etc/kubernetes/pki/etcd/ca.crt --cert /etc/kubernetes/pki/etcd/server.crt --key /etc/kubernetes/pki/etcd/server.key
+
+# snapshot status
+etcdctl snapshot status {snapshot_name} --write-out=table
+
+# restore snapshot
+etcdctl snapshot restore {snapshot_name} --data-dir /var/lib/etcd-restore
+
+# update etcd configuration (yaml manifest file) - change path for the volume 'etcd-data'
+apt install -y vim
+vi /etc/kubernetes/manifests/etcd.yaml
+```
+
+## Identity and Access Management
+### Create User Certificate (PKI)
+```
+# generate key
+openssl genrsa -out {user}.key 2048
+
+# create certificate signing request
+openssl req -new -key {user}.key -subj "/CN={user_name}/O={group_name}" -out {user}.csr
+
+cat <<EOF | tee csr.yml
+apiVersion: certificates.k8s.io/v1
+kind: CertificateSigningRequest
+metadata:
+  name: {user_name}
+spec:
+  groups:
+  - {group_name}
+  request: $(cat {user}.csr | base64 | tr -d "\n")
+  signerName: kubernetes.io/kube-apiserver-client
+  usages:
+  - client auth
+EOF
+
+kubectl apply -f csr.yaml
+```
+### Roles and Role Bindings
+Role is a namespaced object; Cluster Role is a system wide object.
+```
+# create role - allowed verbs: get, list, watch, create,update, patch, delete
+kubectl create role {role_name} --verb= --resource=
+kubectl create clusterrole {role_name} --verb= --resource=
+
+# bind role to specific user
+kubectl create rolebinding {role_binding_name} --role={role_name} --user={user_name}
+
+# check authorizations
+kubectl auth can-i --list -n {namespace}
+```
+
