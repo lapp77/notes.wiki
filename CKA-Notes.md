@@ -46,7 +46,7 @@ openssl genrsa -out {user}.key 2048
 # create certificate signing request
 openssl req -new -key {user}.key -subj "/CN={user_name}/O={group_name}" -out {user}.csr
 
-cat <<EOF | tee csr.yml
+cat <<EOF | tee csr.yaml
 apiVersion: certificates.k8s.io/v1
 kind: CertificateSigningRequest
 metadata:
@@ -61,6 +61,14 @@ spec:
 EOF
 
 kubectl apply -f csr.yaml
+
+# approve csr and get user's certificate
+kubectl certificate approve {csr_name}
+kubectl get csr {csr_name} -o jsonpath='{.status.certificate}' | base64 -d > {user}.crt
+
+# update kubeconfig with user's credentials and add context
+kubectl config set-credentials {user} --client-key={user}.key --client-certificate={user}.crt --embed-certs
+kubectl config set-context {ctx_name} --user={user_name} --cluster={cluster_name}
 ```
 ### Roles and Role Bindings
 Role is a namespaced object; Cluster Role is a system wide object.
@@ -71,6 +79,9 @@ kubectl create clusterrole {role_name} --verb= --resource=
 
 # bind role to specific user
 kubectl create rolebinding {role_binding_name} --role={role_name} --user={user_name}
+
+# bind role to specific group
+kubectl create rolebinding {role_binding_name} --role={role_name} --group={group_name}
 
 # check authorizations
 kubectl auth can-i --list -n {namespace}
