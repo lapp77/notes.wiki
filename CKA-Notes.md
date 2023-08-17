@@ -70,18 +70,25 @@ kubectl get csr {csr_name} -o jsonpath='{.status.certificate}' | base64 -d > {us
 kubectl config set-credentials {user} --client-key={user}.key --client-certificate={user}.crt --embed-certs
 kubectl config set-context {ctx_name} --user={user_name} --cluster={cluster_name}
 ```
+### Create Service Account
+```
+kubectl create sa {sa_name}
+```
 ### Roles and Role Bindings
 Role is a namespaced object; Cluster Role is a system wide object.
 ```
 # create role - allowed verbs: get, list, watch, create,update, patch, delete
-kubectl create role {role_name} --verb= --resource=
-kubectl create clusterrole {role_name} --verb= --resource=
+kubectl create role {role_name} --verb={verbs} --resource={resources}
+kubectl create clusterrole {role_name} --verb={verbs} --resource={resources}
 
-# bind role to specific user
+# bind role to user
 kubectl create rolebinding {role_binding_name} --role={role_name} --user={user_name}
 
-# bind role to specific group
+# bind role to group
 kubectl create rolebinding {role_binding_name} --role={role_name} --group={group_name}
+
+# bind role to service account
+kubectl create rolebinding {role_binding_name} --role={role_name} --serviceaccount={namespace}:{sa_name}
 
 # check authorizations
 kubectl auth can-i --list -n {namespace}
