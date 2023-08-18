@@ -93,4 +93,49 @@ kubectl create rolebinding {role_binding_name} --role={role_name} --serviceaccou
 # check authorizations
 kubectl auth can-i --list -n {namespace}
 ```
-
+## Deploying Applications
+### Scheduling
+Pods can be scheduled to run on a specific node using the `nodeSelector` spec field, or alternatively, the `nodeName` spec field, which is used by daemonSets.
+```
+# apply label to node
+kubectl label node {node_name} {key}={value}
+kubectl get nodes --show-labels
+```
+Another scheduling option uses the pod's `affinity` spec field, which can be used to specify more expressive rules.
+Example using `nodeAffinity`:
+```
+spec:
+  ...
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: {key}
+            operator: In
+            values:
+            - {value}
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 1
+        preference:
+          matchExpressions:
+          - key: {key}
+            operator: In
+            values:
+            - {value}
+```
+Example using `podAffinity`:
+```
+spec:
+  ...
+  affinity:
+    podAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+      - labelSelector:
+          matchExpressions:
+          - key: {key}
+            operator: In
+            values:
+            - {value}
+        topologyKey: "kubernetes.io/hostname"
+```
