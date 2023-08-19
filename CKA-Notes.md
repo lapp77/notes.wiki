@@ -159,8 +159,8 @@ spec:
 ```yaml
 spec:
   containers:
-  - name: .
-    image: .
+  - name: {name}
+    image: {image}
     resources:
       requests:
         cpu: 100m
@@ -168,4 +168,31 @@ spec:
       limits:
         cpu: 2
         memory: 1Gi
+```
+## Orchestrating Applications
+### Deployments
+```sh
+# create deployment
+kubectl create deploy {name} --image {image_name}:{image_tag} –-replicas {count}
+
+# scale deployment
+kubectl scale deploy {name} --replicas {new_count}
+
+# set new image for deployment
+kubectl set image deploy {name} {container_name}={new_image}
+
+# edit deployment
+kubectl edit deploy {name}
+
+# rollout history
+kubectl rollout history deploy {name}
+
+# rollback
+kubectl rollout undo deploy {name}
+
+# rollout status
+kubectl rollout status deploy {name} --revision {rev_number}
+
+# expose deployment (create service)
+kubectl expose deploy {name} --name {svc_name} --port {svc_port} --type {ClusterIP|LoadBalancer|NodePort}
 ```
