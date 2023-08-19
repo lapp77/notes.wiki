@@ -124,6 +124,7 @@
 
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
+- https://www.markdownguide.org/cheat-sheet/
 
 # How-to's
 ## Kubernetes
