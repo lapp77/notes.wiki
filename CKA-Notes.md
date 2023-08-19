@@ -139,3 +139,17 @@ spec:
             - {value}
         topologyKey: "kubernetes.io/hostname"
 ```
+### Resource Requests and Limits
+```
+spec:
+  containers:
+  - name: .
+    image: .
+    resources:
+      requests:
+        cpu: 100m
+        memory: 128Mi
+      limits:
+        cpu: 2
+        memory: 1Gi
+```
