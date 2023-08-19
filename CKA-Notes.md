@@ -109,8 +109,7 @@ kubectl create rolebinding {role_binding_name} --role={role_name} --serviceaccou
 # check authorizations
 kubectl auth can-i --list -n {namespace}
 ```
-## Deploying Applications
-### Scheduling
+## Scheduling
 Pods can be scheduled to run on a specific node using the `nodeSelector` spec field, or alternatively, the `nodeName` spec field, which is used by daemonSets.
 ```sh
 # apply label to node
@@ -169,7 +168,7 @@ spec:
         cpu: 2
         memory: 1Gi
 ```
-## Orchestrating Applications
+## Orchestration
 ### Deployments
 ```sh
 # create deployment
@@ -195,4 +194,30 @@ kubectl rollout status deploy {name} --revision {rev_number}
 
 # expose deployment (create service)
 kubectl expose deploy {name} --name {svc_name} --port {svc_port} --type {ClusterIP|LoadBalancer|NodePort}
+```
+## Application Maintenance
+### Nodes
+The following commands are used to perform maintenance tasks on nodes:
+```sh
+# disable node scheduling
+kubectl cordon {node_name}
+
+# drain node (evict pods)
+kubectl drain {node_name} --ignore-daemonsets # add --force flag to evict non-managed pods
+
+# add/remove taint
+kubectl taint node {node_name} {key}(={value})?:{effect}  # use effect 'NoSchedule' to prevent scheduling on node
+kubectl taint node {node_name} {key}(={value})?:{effect}- # '-' is used to remove taint
+
+# enable node scheduling
+kubectl uncordon {node_name}
+```
+The following commands are used to add a node to the cluster:
+```sh
+# in control-plane node: create bootstrap token
+kubeadm token create --print-join-command
+
+# in worker node
+kubeadm reset    # reset state if node was part of another cluster
+kubeadm join ... # join command printed in control plane
 ```
