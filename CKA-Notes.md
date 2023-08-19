@@ -1,7 +1,7 @@
 ## Cluster Installation and Configuration
 ### Upgrade cluster components
 In control-plane node:
-```
+```sh
 # list components, get current and target versions
 kubeadm upgrade plan
 
@@ -14,7 +14,7 @@ kubeadm upgrade apply v{version}
 ```
 ### etcd Datastore
 In control-plane node:
-```
+```sh
 # install etcdctl
 apt update
 apt install -y etcd-client
@@ -36,10 +36,9 @@ etcdctl snapshot restore {snapshot_name} --data-dir /var/lib/etcd-restore
 apt install -y vim
 vi /etc/kubernetes/manifests/etcd.yaml
 ```
-
 ## Identity and Access Management
 ### Create User Certificate (PKI)
-```
+```sh
 # generate key
 openssl genrsa -out {user}.key 2048
 
@@ -71,12 +70,29 @@ kubectl config set-credentials {user} --client-key={user}.key --client-certifica
 kubectl config set-context {ctx_name} --user={user_name} --cluster={cluster_name}
 ```
 ### Create Service Account
-```
+```sh
 kubectl create sa {sa_name}
+```
+To disable auto mounting the service account into pods do one of the following:
+Service Account Spec:
+```yaml
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: {sa_name}
+automountServiceAccountToken: false
+```
+Pod Spec:
+```yaml
+spec:
+  serviceAccountName: {sa_name} # omit if using 'default' service account
+  automountServiceAccountToken: false
+  containers:
+    ...
 ```
 ### Roles and Role Bindings
 Role is a namespaced object; Cluster Role is a system wide object.
-```
+```sh
 # create role - allowed verbs: get, list, watch, create,update, patch, delete
 kubectl create role {role_name} --verb={verbs} --resource={resources}
 kubectl create clusterrole {role_name} --verb={verbs} --resource={resources}
@@ -96,14 +112,14 @@ kubectl auth can-i --list -n {namespace}
 ## Deploying Applications
 ### Scheduling
 Pods can be scheduled to run on a specific node using the `nodeSelector` spec field, or alternatively, the `nodeName` spec field, which is used by daemonSets.
-```
+```sh
 # apply label to node
 kubectl label node {node_name} {key}={value}
 kubectl get nodes --show-labels
 ```
 Another scheduling option uses the pod's `affinity` spec field, which can be used to specify more expressive rules.
 Example using `nodeAffinity`:
-```
+```yaml
 spec:
   ...
   affinity:
@@ -125,7 +141,7 @@ spec:
             - {value}
 ```
 Example using `podAffinity`:
-```
+```yaml
 spec:
   ...
   affinity:
@@ -140,7 +156,7 @@ spec:
         topologyKey: "kubernetes.io/hostname"
 ```
 ### Resource Requests and Limits
-```
+```yaml
 spec:
   containers:
   - name: .
