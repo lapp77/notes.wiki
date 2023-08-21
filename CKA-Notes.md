@@ -221,3 +221,24 @@ kubeadm token create --print-join-command
 kubeadm reset    # reset state if node was part of another cluster
 kubeadm join ... # join command printed in control plane
 ```
+## Communications
+### Configure DNS
+To change the CIDR range for new services open a shell in the control plane node and perform the following:
+```sh
+# edit the CIDR value in the command option 'service-cluster-ip-range'; 
+# save the file and wait for the API server to restart
+vi /etc/kubernetes/manifests/kube-apiserver.yaml
+
+# edit kubernetes DNS service, and change the value of 'spec.clusterIP' and 'spec.clusterIPs' to match the new CIDR range;
+# the changes are store in a temp file after saving
+kubectl edit svc kube-dns -n kube-system
+kubectl replace -f {path to temp file containing the change} -–force
+
+# update kubelet configuration: change the value of 'clusterDNS' and save
+kubectl edit cm kubelet-config -n kube-system
+
+# upgrade node and reload the system service
+kubeadm upgrade node phase kubelet-config
+systemctl daemon-reload
+systemctl restart kubelet
+```
