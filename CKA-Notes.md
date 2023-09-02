@@ -242,3 +242,41 @@ kubeadm upgrade node phase kubelet-config
 systemctl daemon-reload
 systemctl restart kubelet
 ```
+### Ingress and Ingress Controller
+Install Ingress-Nginx Controller:
+```
+# Helm
+helm upgrade --install ingress-nginx ingress-nginx --repo https://kubernetes.github.io/ingress-nginx --namespace ingress-nginx --create-namespace
+
+# Yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.8.1/deploy/static/provider/cloud/deploy.yaml
+```
+Sample Ingress:
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: hello
+spec:
+  rules:
+    - host: hello.com
+      http:
+        paths:
+          # 'pathType' one of: Exact, Prefix or ImplementationSpecific
+          - pathType: ImplementationSpecific
+            backend:
+              service:
+                name: hello-svc
+                port:
+                  number: 80
+    - host: app.hello.com
+      http:
+        paths:
+          - pathType: Exact
+            path: "/"
+            backend:
+              service:
+                name: nginx
+                port:
+                  number: 8080
+```
