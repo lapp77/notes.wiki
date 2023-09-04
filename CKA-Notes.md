@@ -244,7 +244,7 @@ systemctl restart kubelet
 ```
 ### Ingress and Ingress Controller
 Install Ingress-Nginx Controller:
-```
+```sh
 # Helm
 helm upgrade --install ingress-nginx ingress-nginx --repo https://kubernetes.github.io/ingress-nginx --namespace ingress-nginx --create-namespace
 
@@ -279,4 +279,20 @@ spec:
                 name: nginx
                 port:
                   number: 8080
+```
+### Cluster Node Networking
+Install CNI Plugins
+```sh
+# do these on both control-plane and worker nodes
+wget https://github.com/containernetworking/plugins/releases/download/v1.1.1/cni-plugins-linux-amd64-v1.1.1.tgz
+tar -xvf cni-plugins-linux-amd64-v1.1.1.tgz
+mv bridge /opt/cni/bin/
+```
+Install Flannel
+```sh
+kubectl apply -f https://github.com/flannel-io/flannel/releases/latest/download/kube-flannel.yml
+```
+Install Calico
+```sh
+kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.26.1/manifests/tigera-operator.yaml
 ```
