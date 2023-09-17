@@ -37,6 +37,7 @@
 
 ## Terraform
 - https://www.freecodecamp.org/news/hashicorp-terraform-associate-certification-study-course-pass-the-exam-with-this-free-12-hour-course/
+- https://www.freecodecamp.org/news/terraform-certified-associate-003-study-notes/
 
 # Online Programming Courses
 - https://www.freecodecamp.org/news/free-online-programming-cs-courses/
@@ -44,6 +45,7 @@
 ## Algorithms and Data Structures
 - https://www.freecodecamp.org/news/learn-all-about-data-structures-used-in-computer-science/
 - https://www.freecodecamp.org/news/learn-dynamic-programing-to-solve-coding-challenges/
+- https://www.freecodecamp.org/news/learn-dynamic-programming-in-java/
 - https://www.freecodecamp.org/news/learn-greedy-algorithms/
 - https://www.freecodecamp.org/news/learn-how-graph-algorithms-work/
 - https://www.freecodecamp.org/news/intro-to-algorithms-with-python/
@@ -118,6 +120,7 @@
 
 ## CSS
 - https://www.freecodecamp.org/news/complete-guide-to-css-transform-functions-and-properties/
+- https://www.freecodecamp.org/news/css-transition-vs-css-animation-handbook/
 
 ## Linux / Shell Scripting
 - https://www.freecodecamp.org/news/how-to-search-for-files-from-the-linux-command-line/
