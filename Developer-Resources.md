@@ -98,6 +98,7 @@
 - https://www.freecodecamp.org/news/execution-context-how-javascript-works-behind-the-scenes
 - https://www.freecodecamp.org/news/scope-and-closures-in-javascript/
 - https://www.freecodecamp.org/news/lexical-scope-in-javascript/
+- https://ui.dev/ultimate-guide-to-execution-contexts-hoisting-scopes-and-closures-in-javascript?ck_subscriber_id=1697808262
 - https://snipcart.com/blog/javascript-practice-exercises
 - https://www.freecodecamp.org/news/extract-pdf-pages-render-with-javascript/
 - https://www.freecodecamp.org/news/javascript-design-patterns-explained/
