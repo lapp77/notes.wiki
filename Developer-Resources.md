@@ -89,6 +89,9 @@
 ## Blockchain
 - https://www.freecodecamp.org/news/learn-blockchain-solidity-full-stack-javascript-development/
 
+## Algorithmic Trading
+-https://www.freecodecamp.org/news/learn-algorithmic-trading-using-python
+
 ## Miscellaneous
 - https://www.freecodecamp.org/news/learn-bash-scripting-tutorial/
 
