@@ -125,6 +125,7 @@
 ## CSS
 - https://www.freecodecamp.org/news/complete-guide-to-css-transform-functions-and-properties/
 - https://www.freecodecamp.org/news/css-transition-vs-css-animation-handbook/
+- https://fffuel.co/css-selectors/?ck_subscriber_id=1697808262
 
 ## Linux / Shell Scripting
 - https://www.freecodecamp.org/news/how-to-search-for-files-from-the-linux-command-line/
