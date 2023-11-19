@@ -19,6 +19,7 @@
 - https://www.freecodecamp.org/news/real-world-coding-interview-for-software-engineering/
 - https://www.freecodecamp.org/news/prepare-for-your-javascript-interview/
 - https://www.freecodecamp.org/news/collaborative-problem-solving-with-python/
+- https://www.freecodecamp.org/news/master-technical-interviews/
 
 # Certification Study Courses
 - https://www.freecodecamp.org/news/free-certificates/
@@ -30,6 +31,7 @@
 - https://www.freecodecamp.org/news/azure-fundamentals-course-az900/
 - https://www.freecodecamp.org/news/azure-administrator-certification-az-104-pass-the-exam-with-this-free-11-hour-course/
 - https://www.freecodecamp.org/news/azure-developer-certification-az-204-pass-the-exam-with-this-free-13-5-hour-course/
+- https://www.freecodecamp.org/news/become-an-azure-solutions-architect-expert-pass-the-az-305-exam/
 
 ## Kubernetes
 - https://www.freecodecamp.org/news/cncf-kubernetes-cloud-native-associate-exam-course
