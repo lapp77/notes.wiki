@@ -59,6 +59,7 @@
 - https://www.freecodecamp.org/news/learn-machine-learning-and-neural-networks-without-frameworks/
 
 ## Cloud
+- https://www.freecodecamp.org/news/free-107-hour-aws-cloud-project-bootcamp/
 - https://www.coursera.org/learn/gcp-fundamentals-aws
 - https://www.freecodecamp.org/news/how-to-use-terraform-to-deploy-a-site-on-google-cloud-platform
 
