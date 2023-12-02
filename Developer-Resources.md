@@ -76,6 +76,7 @@
 - https://www.freecodecamp.org/news/code-a-full-stack-instagram-clone-with-flutter-and-firebase/
 - https://www.freecodecamp.org/news/learn-flutter-full-course/
 - https://www.freecodecamp.org/news/code-google-docs-with-flutter/
+- https://flutteruniversity.gitbook.io/docs/
 
 ## Kubernetes
 - https://www.freecodecamp.org/news/learn-kubernetes-and-start-containerizing-your-applications/
