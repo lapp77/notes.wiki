@@ -54,6 +54,7 @@
 - https://algs4.cs.princeton.edu/home/
 - https://www.coursera.org/learn/algorithms-part1
 - https://www.coursera.org/learn/algorithms-part2
+- https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 
 ## AI / Machine Learning
 - https://www.freecodecamp.org/news/learn-machine-learning-and-neural-networks-without-frameworks/
@@ -94,7 +95,7 @@
 - https://www.freecodecamp.org/news/learn-blockchain-solidity-full-stack-javascript-development/
 
 ## Algorithmic Trading
--https://www.freecodecamp.org/news/learn-algorithmic-trading-using-python
+- https://www.freecodecamp.org/news/learn-algorithmic-trading-using-python
 
 ## Miscellaneous
 - https://www.freecodecamp.org/news/learn-bash-scripting-tutorial/
