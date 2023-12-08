@@ -8,6 +8,7 @@
 - https://github.com/goldbergyoni/nodebestpractices
 - https://github.com/josephmisiti/awesome-machine-learning
 - https://github.com/danistefanovic/build-your-own-x
+- https://dev.to/madza/19-github-repositories-every-developer-should-bookmark-13bd?mc_cid=b2a824284f&mc_eid=a4e8060914
 
 # Coding Interview Problems
 - https://www.sitepoint.com/node-js-interview-questions/
