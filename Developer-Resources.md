@@ -140,6 +140,9 @@
 - https://www.freecodecamp.org/news/gitting-things-done-book/
 - https://www.freecodecamp.org/news/git-rebase-handbook/
 
+## Interview Prep
+- https://www.freecodecamp.org/news/mastering-behavioral-interviews-for-software-developers/
+
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
 - https://www.markdownguide.org/cheat-sheet/
