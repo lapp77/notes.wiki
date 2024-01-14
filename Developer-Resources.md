@@ -137,6 +137,7 @@
 - https://www.freecodecamp.org/news/how-to-search-for-files-from-the-linux-command-line/
 
 ## Git
+- https://www.freecodecamp.org/news/gitting-things-done-book/
 - https://www.freecodecamp.org/news/git-rebase-handbook/
 
 ## Miscellaneous
