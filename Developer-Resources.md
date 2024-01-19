@@ -100,6 +100,7 @@
 
 ## Miscellaneous
 - https://www.freecodecamp.org/news/learn-bash-scripting-tutorial/
+- https://www.freecodecamp.org/news/nginx/
 
 # Articles
 ## Javascript
