@@ -52,10 +52,11 @@
 - https://www.freecodecamp.org/news/learn-greedy-algorithms/
 - https://www.freecodecamp.org/news/learn-how-graph-algorithms-work/
 - https://www.freecodecamp.org/news/intro-to-algorithms-with-python/
+- https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-2/
+- https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 - https://algs4.cs.princeton.edu/home/
 - https://www.coursera.org/learn/algorithms-part1
 - https://www.coursera.org/learn/algorithms-part2
-- https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 
 ## AI / Machine Learning
 - https://www.freecodecamp.org/news/learn-machine-learning-and-neural-networks-without-frameworks/
