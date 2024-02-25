@@ -60,6 +60,7 @@
 
 ## AI / Machine Learning
 - https://www.freecodecamp.org/news/learn-machine-learning-and-neural-networks-without-frameworks/
+- https://www.freecodecamp.org/news/deep-learning-fundamentals-handbook-start-a-career-in-ai/
 
 ## Cloud
 - https://www.freecodecamp.org/news/free-107-hour-aws-cloud-project-bootcamp/
