@@ -87,6 +87,7 @@
 
 ## Nodejs Frameworks
 - https://www.freecodecamp.org/news/learn-nestjs-by-building-a-crud-api/
+- https://www.freecodecamp.org/news/serverless-node-js-tutorial/
 
 ## CI/CD
 - https://www.freecodecamp.org/news/devops-with-gitlab-ci-course/
@@ -149,6 +150,7 @@
 ## Miscellaneous
 - https://www.freecodecamp.org/news/markdown-cheatsheet/
 - https://www.markdownguide.org/cheat-sheet/
+- https://www.freecodecamp.org/news/regex-in-javascript/
 
 # How-to's
 ## Kubernetes
