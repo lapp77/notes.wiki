@@ -54,6 +54,7 @@
 - https://www.freecodecamp.org/news/intro-to-algorithms-with-python/
 - https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-2/
 - https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
+- https://www.freecodecamp.org/news/top-10-javascript-algorithms-for-coding-challenges/
 - https://algs4.cs.princeton.edu/home/
 - https://www.coursera.org/learn/algorithms-part1
 - https://www.coursera.org/learn/algorithms-part2
