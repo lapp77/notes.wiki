@@ -88,6 +88,7 @@
 
 ## Nodejs Frameworks
 - https://www.freecodecamp.org/news/learn-nestjs-by-building-a-crud-api/
+- https://www.freecodecamp.org/news/comprehensive-nestjs-course/
 - https://www.freecodecamp.org/news/serverless-node-js-tutorial/
 
 ## CI/CD
