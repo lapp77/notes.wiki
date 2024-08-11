@@ -58,6 +58,7 @@
 - https://algs4.cs.princeton.edu/home/
 - https://www.coursera.org/learn/algorithms-part1
 - https://www.coursera.org/learn/algorithms-part2
+- https://algo-ds.com/introduction.html?mc_cid=6fbedbffc6&mc_eid=a4e8060914
 
 ## AI / Machine Learning
 - https://www.freecodecamp.org/news/learn-machine-learning-and-neural-networks-without-frameworks/
